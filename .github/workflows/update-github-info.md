@@ -15,7 +15,9 @@ engine:
   copilot-sdk: true
 network:
   allowed:
-    - github
+    - github.blog
+    - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch: {}
@@ -29,11 +31,12 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and the current `site/content/github-info.md`. Then web-fetch both:
+Read `notes/mona-notes.md` and the current `site/content/github-info.md`. Then web-fetch each source:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
-Identify recent items that offer practical guidance for developers. Update only `site/content/github-info.md`; keep additions concise and avoid repeating existing content. Support every new claim with a direct link to its GitHub Blog or Changelog source.
+Identify recent items that offer practical guidance for developers. Update only `site/content/github-info.md`; keep additions concise and avoid repeating existing content. Support every new claim with a direct link to its source, and identify whether it comes from the GitHub Blog, Changelog, or Awesome Copilot.
 
 If there is no useful, verifiable update, make no file changes and use `noop` with a brief reason. Otherwise, propose the change through the configured pull-request safe output only. Do not write directly to the base branch. In the pull request description, summarize the update, cite its sources, and ask Mona to review it.
